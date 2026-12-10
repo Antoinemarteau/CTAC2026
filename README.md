@@ -2,25 +2,26 @@
 
 Slides for
 
-*"On solving surface PDE using finite elements on body-fitted $C^1$ discrete subdivision surfaces"*
+"On solving surface PDE using finite elements on body-fitted $`C^1`$ discrete subdivision surfaces"
 
-presented by Antoine Marteau (@Antoinemarteau) at the The 23rd Biennial
-Computational Techniques and Applications Conference, December 11, 2026.
-Collaboration with Santiago Badia (@santiagobadia).
+presented by Antoine Marteau ([@Antoinemarteau](https://github.com/Antoinemarteau))
+at the 23rd Biennial Computational Techniques and Applications Conference
+(CTAC 2026), December 11, 2026. Collaboration with Santiago Badia
+([@santiagobadia](https://github.com/santiagobadia)).
 
-##### Abstract:
+### Abstract
 
-*In this work, we explore discretizing surface PDEs on Charles Loop’s
-subdivision surfaces. Such surface are $C^1$, $C^2$ _a.e._ discrete surface
+In this work, we explore discretizing surface PDEs on Charles Loop’s
+subdivision surfaces. Such surface are $`C^1`$, $`C^2`$ a.e. discrete surface
 parametrized by a control mesh of triangles of the surface. They can
-approximate surfaces of arbitrary topology at convergence rate > 3, and are
+approximate surfaces of arbitrary topology at convergence rate $`> 3`$, and are
 built using splines or piecewise spline spaces on each triangle of the control
 mesh. We explore solving PDEs on the tangent space on such surfaces using
 standard finite elements mapped to the surface by the subdivision geometric
 map. This framework enables combining standard conforming finite element
 discretization on a discrete surface admitting continuous normal and tangent
 vector fields, paving the way towards easier and better-behaved resolution of
-geometric PDEs.*
+geometric PDEs.
 
 <!-- This is commented out.
 
