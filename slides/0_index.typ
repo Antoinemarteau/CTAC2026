@@ -6,6 +6,7 @@
 == Context and motivation
 
 Objective: numerical modelling of geometric-PDEs on boddy-fitted smooth discrete surfaces
+- evolve geometry depending on surface PDE solutions
 - continuous tangent and normal vectors//, intrinsinc formulation
 - vector $H^1$ discrete spaces on surfaces of arbitrary topology
 - surface evolution possibly depends on the solution of a surface PDE (biology applications)
@@ -25,8 +26,9 @@ Advantages
 
 Challenges
 - non-interpolating (geometric fitting needed)
-- the Loop parametrization is not well-behaved and requires non-trivial adaptive mesh refinement
-- vector-valued FE spaces mapped by Loop parametrization have not been studied
+- the Loop parametrization is not well-behaved and requires non-trivial adaptive mesh refinement #footcite(<dietz_subdivision_2023>)
+
+$->$ $H^1$ vector-valued FE spaces mapped by Loop parametrization have not been studied
 
 
   ],
